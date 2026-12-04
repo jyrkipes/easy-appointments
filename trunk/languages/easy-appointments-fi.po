@@ -87,14 +87,12 @@ msgstr "Poista"
 #: new-ui/class-ea-locations-new-ui.php:174
 #: new-ui/templates/locations-page.php:31
 #: new-ui/templates/locations-page.php:88
-#, fuzzy
 msgid "Add location"
-msgstr "Lisää uusi toimipaikka"
+msgstr "Lisää toimipaikka"
 
 #: new-ui/class-ea-locations-new-ui.php:175
-#, fuzzy
 msgid "Edit location"
-msgstr "Toimipaikka"
+msgstr "Muokkaa toimipaikkaa"
 
 #: new-ui/class-ea-services-new-ui.php:190
 msgid "minutes"
@@ -118,16 +116,14 @@ msgstr "Hinta"
 
 #: new-ui/class-ea-services-new-ui.php:194
 #: new-ui/templates/services-page.php:70
-#, fuzzy
 msgid "Duration"
-msgstr "varaus"
+msgstr "Kesto"
 
 #: new-ui/class-ea-services-new-ui.php:174
 #: new-ui/templates/services-page.php:34
 #: new-ui/templates/services-page.php:96
-#, fuzzy
 msgid "Add service"
-msgstr "Lisää uusi palvelu"
+msgstr "Lisää palvelu"
 
 #: new-ui/class-ea-services-new-ui.php:93
 #: new-ui/class-ea-services-new-ui.php:94
@@ -145,21 +141,18 @@ msgstr ""
 
 #: new-ui/templates/vacation-page.php:74
 #: new-ui/templates/vacation-page.php:118
-#, fuzzy
 msgid "Dates"
-msgstr "Päivämäärä"
+msgstr "Päivämäärät"
 
 #: new-ui/class-ea-vacation-new-ui.php:239
 #: new-ui/templates/vacation-page.php:37
 #: new-ui/templates/vacation-page.php:93
-#, fuzzy
 msgid "Add vacation"
-msgstr "Lisää uusi toimipaikka"
+msgstr "Lisää loma"
 
 #: new-ui/class-ea-vacation-new-ui.php:240
-#, fuzzy
 msgid "Edit vacation"
-msgstr "Toimipaikka"
+msgstr "Muokkaa lomaa"
 
 #: new-ui/class-ea-services-new-ui.php:201
 #: new-ui/templates/appointments-page.php:170
@@ -251,9 +244,8 @@ msgstr "Asetukset"
 #: new-ui/templates/vacation-page.php:32
 #: src/admin.php:827
 #: src/admin.php:828
-#, fuzzy
 msgid "Vacation"
-msgstr "Toimipaikka"
+msgstr "Loma"
 
 #: src/admin.php:837
 #: src/admin.php:838
@@ -267,9 +259,8 @@ msgid "Slot is taken"
 msgstr ""
 
 #: src/ajax.php:2835
-#, fuzzy
 msgid "Invalid email address!"
-msgstr "Sähköpostin muoto on virheellinen"
+msgstr "Virheellinen sähköpostiosoite!"
 
 #: src/ajax.php:2839
 #: src/ajax.php:2871
@@ -281,14 +272,12 @@ msgid "Request completed, please check email."
 msgstr ""
 
 #: src/ajax.php:3653
-#, fuzzy
 msgid "Invalid captcha!"
-msgstr "Väärä token."
+msgstr "Virheellinen varmistuskoodi!"
 
 #: src/api/gdpr.php:70
-#, fuzzy
 msgid "Data deleted"
-msgstr "Poista"
+msgstr "Tiedot poistettu"
 
 #: src/api/logactions.php:67
 msgid "Log records deleted"
@@ -319,9 +308,8 @@ msgstr ""
 
 #: src/frontend.php:263
 #: src/frontend.php:766
-#, fuzzy
 msgid "Internal error. Please try again later."
-msgstr "Jokin meni pieleen.Olkaa hyvä ja yrittäkää uudelleen."
+msgstr "Sisäinen virhe. Yritä myöhemmin uudelleen."
 
 #: src/frontend.php:264
 #: src/frontend.php:767
@@ -440,9 +428,8 @@ msgid "Please check your appointment details below and confirm:"
 msgstr "Ole hyvä ja tarkista varauksesi tiedot alla ja lähetä varaus:"
 
 #: src/frontend.php:763
-#, fuzzy
 msgid "You can't select this time slot!'"
-msgstr "Voit käyttää näitä tagejä sähköpostiviestissä"
+msgstr "Et voi valita tätä aikaa!"
 
 #: src/ajax.php:3025
 #: src/install.php:587
@@ -469,13 +456,8 @@ msgstr "hylätty"
 #: new-ui/class-ea-appointments-new-ui.php:344
 #: src/admin.php:969
 #: src/logic.php:554
-#, fuzzy
 msgid "cancelled"
-msgstr ""
-"#-#-#-#-#  catalog.po (Easy Appointments 1.8.13)  #-#-#-#-#\n"
-"peruuttu\n"
-"#-#-#-#-#  catalog.po (Easy Appointments 1.8.13)  #-#-#-#-#\n"
-"Peruuttu"
+msgstr "peruttu"
 
 #: new-ui/class-ea-appointments-new-ui.php:345
 #: src/admin.php:970
@@ -492,18 +474,16 @@ msgid "Invalid token."
 msgstr "Väärä token."
 
 #: src/mail.php:204
-#, fuzzy
 msgid "Appointment is already confirmed!"
-msgstr "Varausta ei voida vahvistaa."
+msgstr "Varaus on jo vahvistettu!"
 
 #: src/mail.php:230
 msgid "Appointment has been confirmed."
 msgstr "Varaus on vahvistettu."
 
 #: src/mail.php:239
-#, fuzzy
 msgid "Appointment is already cancelled!"
-msgstr "Varaus peruuttu"
+msgstr "Varaus on jo peruttu!"
 
 #: src/mail.php:244
 msgid "Appointment can't be cancelled!"
@@ -515,24 +495,21 @@ msgstr "Varausta ei voida peruuttaa"
 
 #: src/mail.php:306
 msgid "Appointment has been cancelled"
-msgstr "Varaus peruuttu"
+msgstr "Varaus on peruttu."
 
 #: src/mail.php:321
-#, fuzzy
 msgid "Appointment link action"
-msgstr "Varausta ei voida vahvistaa."
+msgstr "Varauksen käsittely"
 
 #: src/api/apifullcalendar.php:462
 #: src/mail.php:589
-#, fuzzy
 msgid "Cancel appointment"
-msgstr "Ei varauksia"
+msgstr "Peruuta varaus"
 
 #: src/api/apifullcalendar.php:463
 #: src/mail.php:590
-#, fuzzy
 msgid "Confirm appointment"
-msgstr "Ei varauksia"
+msgstr "Vahvista varaus"
 
 #: new-ui/templates/tabs/tab-form-fields.php:40
 #: src/metafields.php:26
@@ -726,9 +703,8 @@ msgid "General"
 msgstr ""
 
 #: src/templates/admin.tpl.php:26
-#, fuzzy
 msgid "Mail Notifications"
-msgstr "Ilmoitukset"
+msgstr "Sähköposti-ilmoitukset"
 
 #: src/templates/admin.tpl.php:29
 msgid "FullCalendar Shortcode"
@@ -745,7 +721,6 @@ msgstr "Päivämäärä ja aika"
 
 #: new-ui/templates/tabs/tab-form-fields.php:28
 #: src/templates/admin.tpl.php:41
-#, fuzzy
 msgid "Custom Form Fields"
 msgstr "Mukautetut lomakekentät"
 
@@ -767,9 +742,8 @@ msgstr ""
 
 #: new-ui/templates/tabs/tab-payments.php:31
 #: src/templates/admin.tpl.php:56
-#, fuzzy
 msgid "Money Format"
-msgstr "Ajan esitystapa"
+msgstr "Rahan esitystapa"
 
 #: new-ui/templates/tabs/tab-general.php:62
 #: src/templates/admin.tpl.php:90
@@ -777,9 +751,8 @@ msgid "Compatibility mode"
 msgstr "Yhteensopivuustila"
 
 #: src/templates/admin.tpl.php:92
-#, fuzzy
 msgid "If you can't EDIT or DELETE conecntion or any other settings, you should mark this option. NOTE: After saving this options you must refresh page!"
-msgstr "Valitse tämä vaihtoehto, jos Varausvaihtoehtoja tai muita asetuksia ei voi MUOKATA tai POISTAA. HUOM:  <strong>Päivitä sivu sen jälkeen kun olet tallentanut asetukset!</strong>"
+msgstr "Valitse tämä, jos varausvaihtoehtoja tai muita asetuksia ei voi MUOKATA tai POISTAA. HUOM: päivitä sivu, kun olet tallentanut asetukset!"
 
 #: new-ui/templates/tabs/tab-general.php:102
 #: src/templates/admin.tpl.php:116
@@ -788,9 +761,8 @@ msgstr "Varauksien enimmäismäärä"
 
 #: src/templates/admin.tpl.php:118
 #: src/templates/admin.tpl.php:128
-#, fuzzy
 msgid "Number of appointments that one visitor can make reservation before limit alert is shown. Appointments are counted during one day."
-msgstr "Enimmäismäärä varauksia per käyttäjä per päivä. Enimmäismäärän ylitettyä käyttälle näytetään varoitus."
+msgstr "Varausten määrä, jonka yksi käyttäjä voi tehdä ennen kuin rajoitusilmoitus näytetään. Varaukset lasketaan päiväkohtaisesti."
 
 #: new-ui/templates/tabs/tab-general.php:138
 #: src/templates/admin.tpl.php:137
@@ -886,9 +858,8 @@ msgstr "Varaus"
 #: src/templates/admin.tpl.php:629
 #: src/templates/admin.tpl.php:708
 #: src/templates/admin.tpl.php:740
-#, fuzzy
 msgid "Cancelled"
-msgstr "Peruuta"
+msgstr "Peruttu"
 
 #: new-ui/templates/tabs/tab-general.php:185
 #: new-ui/templates/tabs/tab-notifications.php:31
@@ -931,9 +902,8 @@ msgid "Pending notification emails"
 msgstr "Käsittelyssä olevat sähköposti-ilmoitukset"
 
 #: src/templates/admin.tpl.php:535
-#, fuzzy
 msgid "Enter email adress that will receive new reservation notification. Separate multiple emails with , (comma)"
-msgstr "Anna sähköpostiosoite, johon varausilmoitus lähetetään. Erota useampi osoite pilkulla"
+msgstr "Sähköpostiosoite, johon ilmoitus uudesta varauksesta lähetetään. Erota useampi osoite pilkulla (,)."
 
 #: new-ui/templates/tabs/tab-notifications.php:298
 #: src/templates/admin.tpl.php:652
@@ -952,14 +922,12 @@ msgstr "Asiakkaan sähköposti-ilmoituksen otsikko"
 
 #: new-ui/templates/tabs/tab-notifications.php:209
 #: src/templates/admin.tpl.php:569
-#, fuzzy
 msgid "Send email to worker"
-msgstr "Lähetä viesti asiakkaalle"
+msgstr "Lähetä sähköposti työntekijälle"
 
 #: src/templates/admin.tpl.php:572
-#, fuzzy
 msgid "Mark this option if you want to employee receive admin email after filing the form."
-msgstr "Valitse tämä vaihtoehto, jos haluat asiakkaan saavan sähköpostiviestin lomakkeen täyttämisen jälkeen."
+msgstr "Valitse tämä, jos haluat työntekijän saavan ylläpidon sähköposti-ilmoituksen lomakkeen lähettämisen jälkeen."
 
 #: new-ui/templates/tabs/tab-notifications.php:250
 #: src/templates/admin.tpl.php:609
@@ -967,9 +935,8 @@ msgid "Send email to user"
 msgstr "Lähetä viesti asiakkaalle"
 
 #: src/templates/admin.tpl.php:611
-#, fuzzy
 msgid "Mark this option if you want to user receive email after filing the form."
-msgstr "Valitse tämä vaihtoehto, jos haluat asiakkaan saavan sähköpostiviestin lomakkeen täyttämisen jälkeen."
+msgstr "Valitse tämä, jos haluat käyttäjän saavan sähköpostiviestin lomakkeen lähettämisen jälkeen."
 
 #: new-ui/templates/tabs/tab-notifications.php:175
 #: src/templates/admin.tpl.php:642
@@ -1028,9 +995,8 @@ msgid "Done message"
 msgstr "\"Valmis\" ilmoitus"
 
 #: src/templates/admin.tpl.php:946
-#, fuzzy
 msgid "Message that user receive after completing appointment"
-msgstr "Ilmoitus, jonka käyttäjä näkee lähetettyän varauksen"
+msgstr "Ilmoitus, jonka käyttäjä näkee varauksen tekemisen jälkeen"
 
 #: new-ui/templates/tabs/tab-date-time.php:37
 #: src/templates/admin.tpl.php:975
@@ -1038,9 +1004,8 @@ msgid "Time format"
 msgstr "Ajan esitystapa"
 
 #: src/templates/admin.tpl.php:977
-#, fuzzy
 msgid "Notice : date/time formating for email notification are done by Settings > General."
-msgstr "Huomaa: sähköpostissa esiintyvien päivämäärän ja ajan esitystapa määritellään <b>Settings > General</b>."
+msgstr "Huomaa: sähköposti-ilmoitusten päivämäärän ja ajan esitystapa määritetään kohdassa Asetukset > Yleiset."
 
 #: new-ui/templates/tabs/tab-date-time.php:57
 #: src/templates/admin.tpl.php:991
@@ -1052,9 +1017,8 @@ msgid "Block time"
 msgstr "Varauksen esto"
 
 #: src/templates/admin.tpl.php:1009
-#, fuzzy
 msgid "(in minutes). Prevent visitor from making an appointment if there are less minutes than this."
-msgstr "(minuuteissa). Estä tekemästä varausta, jos varausajan kohtaan on vähemmän minuutteja kuin tässä."
+msgstr "(minuutteina). Estä varauksen tekeminen, jos varauksen alkuun on vähemmän minuutteja kuin tämä."
 
 #: new-ui/templates/tabs/tab-form-fields.php:41
 #: src/templates/admin.tpl.php:1041
@@ -1063,9 +1027,8 @@ msgstr ""
 
 #: new-ui/templates/tabs/tab-form-fields.php:43
 #: src/templates/admin.tpl.php:1043
-#, fuzzy
 msgid "Textarea"
-msgstr "Teksti"
+msgstr "Tekstialue"
 
 #: new-ui/templates/tabs/tab-form-fields.php:127
 #: new-ui/templates/tabs/tab-form-style.php:294
@@ -1075,9 +1038,8 @@ msgid "Add"
 msgstr "Lisää"
 
 #: src/templates/admin.tpl.php:1055
-#, fuzzy
 msgid "* To use using the email notification for user there must be field named \"email\" or \"e-mail\" or field with type \"email\""
-msgstr "Jotta käyttäjä saisi varausvahvistuksen sähköpostitse, sähköpostikentän nimen tulee olla \"Email\""
+msgstr "* Jotta käyttäjälle voidaan lähettää sähköposti-ilmoitus, lomakkeella täytyy olla kenttä nimeltä \"email\" tai \"e-mail\" tai kenttä, jonka tyyppi on \"email\""
 
 #: src/templates/admin.tpl.php:1064
 #: src/templates/admin.tpl.php:1089
@@ -1124,9 +1086,8 @@ msgid "I agree field"
 msgstr "\"Hyväksyn\" -kenttä"
 
 #: src/templates/admin.tpl.php:1164
-#, fuzzy
 msgid "I agree option at the end of form. If this is marked user must confirm \"I agree\" checkbox."
-msgstr "\"Hyväksyn\" -kenttä lomakkeen lopussa. Jos tämä vaihtoehto on valittu, käyttäjän tulee merkata \"Hyväksy\"-kenttä jatkaakseen."
+msgstr "\"Hyväksyn\"-valinta lomakkeen lopussa. Jos tämä on valittuna, käyttäjän täytyy merkitä \"Hyväksyn\"-valintaruutu."
 
 #: new-ui/templates/tabs/tab-form-style.php:333
 #: src/templates/admin.tpl.php:1213
@@ -1139,14 +1100,12 @@ msgid "Go to page"
 msgstr "Siirry sivulle"
 
 #: src/templates/admin.tpl.php:1180
-#, fuzzy
 msgid "After a visitor creates an appointment on the front-end form. Leave blank to turn off redirect."
-msgstr "sen jälkeen kun käyttäjä on lähettänyt varauksen."
+msgstr "Kun käyttäjä on tehnyt varauksen lomakkeella. Jätä tyhjäksi, jos et halua uudelleenohjausta."
 
 #: src/templates/admin.tpl.php:1188
-#, fuzzy
 msgid "Advance Go to"
-msgstr "Peruuttamisen jälkeen siirry"
+msgstr "Palvelukohtainen uudelleenohjaus"
 
 #: src/templates/admin.tpl.php:1190
 msgid "Add custom redirect based on service."
@@ -1174,9 +1133,8 @@ msgstr ""
 #: new-ui/templates/tabs/tab-form-fields.php:102
 #: new-ui/templates/tabs/tab-gdpr.php:41
 #: src/templates/admin.tpl.php:1322
-#, fuzzy
 msgid "Label"
-msgstr "Labelit"
+msgstr "Otsikko"
 
 #: src/templates/admin.tpl.php:1324
 msgid "Label next to checkbox."
@@ -1194,9 +1152,8 @@ msgstr ""
 
 #: new-ui/templates/tabs/tab-gdpr.php:67
 #: src/templates/admin.tpl.php:1340
-#, fuzzy
 msgid "Error message"
-msgstr "\"Valmis\" ilmoitus"
+msgstr "Virheilmoitus"
 
 #: src/templates/admin.tpl.php:1342
 msgid "Message if user don't mark the GDPR checkbox."
@@ -1245,14 +1202,12 @@ msgid "Hide price in whole customers form."
 msgstr ""
 
 #: src/templates/admin.tpl.php:1504
-#, fuzzy
 msgid "Mask options"
-msgstr "Ilmoitukset"
+msgstr "Syötemaskin asetukset"
 
 #: new-ui/templates/tabs/tab-tools.php:17
-#, fuzzy
 msgid "Test Email"
-msgstr "Email"
+msgstr "Testisähköposti"
 
 #: new-ui/templates/appointments-page.php:72
 #: src/templates/appointments.tpl.php:66
@@ -1353,9 +1308,8 @@ msgid "Action"
 msgstr "Toiminto"
 
 #: src/templates/appointments.tpl.php:288
-#, fuzzy
 msgid "Send email notification :"
-msgstr "Lähetä sähköposti-ilmoitus"
+msgstr "Lähetä sähköposti-ilmoitus:"
 
 #: src/templates/mail.cancel.tpl.php:6
 msgid "Do you want to Cancel appointment?"
@@ -1394,27 +1348,24 @@ msgid "Export data in Excel CSV format for selected time period."
 msgstr ""
 
 #: src/templates/report.tpl.php:26
-#, fuzzy
 msgid "Back to Reports"
-msgstr "Raportit"
+msgstr "Takaisin raportteihin"
 
 #: src/templates/report.tpl.php:80
 msgid "Fields"
 msgstr ""
 
 #: src/templates/report.tpl.php:82
-#, fuzzy
 msgid "Click to customize columns for export"
-msgstr "Klikkaa menu ikonista avatakseen raportin"
+msgstr "Valitse vietävät sarakkeet napsauttamalla"
 
 #: src/templates/report.tpl.php:87
 msgid "Place fields separate by , for example: id,name,email"
 msgstr ""
 
 #: src/templates/report.tpl.php:89
-#, fuzzy
 msgid "Save settings"
-msgstr "Asetukset"
+msgstr "Tallenna asetukset"
 
 #: src/templates/report.tpl.php:105
 msgid "Export data to CSV, can be imported to MS Excel, OpenOffice Calc... "
